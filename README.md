@@ -1,6 +1,17 @@
 # CineExtract — Movie Review Extractor
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://cineextract-peach.vercel.app/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-e5a93c?style=for-the-badge)](LICENSE)
+
 A clean full-stack web application that turns unstructured movie reviews and paragraphs into structured JSON metadata using **LangChain**, **Groq**, **FastAPI**, and a vanilla **HTML / CSS / JavaScript** frontend.
+
+## Live Demo
+
+Try CineExtract in your browser (deployed on Vercel):
+
+**[https://cineextract-peach.vercel.app](https://cineextract-peach.vercel.app/)**
 
 ## Features
 
